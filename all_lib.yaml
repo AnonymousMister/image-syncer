@@ -14,5 +14,8 @@
 #docker.io/ionewu/owjdxb_a64: registry.cn-shanghai.aliyuncs.com/all_lib/owjdxb_a64
 #docker.io/razeencheng/iosbackup:latest: registry.cn-shanghai.aliyuncs.com/all_lib/iosbackup
 
-docker.io/kuingsmile/piclist: registry.cn-shanghai.aliyuncs.com/all_lib/piclist
+#docker.io/kuingsmile/piclist: registry.cn-shanghai.aliyuncs.com/all_lib/piclist
+
+
+docker.io/kopia/kopia:latest: registry.cn-shanghai.aliyuncs.com/all_lib/kopia
 
