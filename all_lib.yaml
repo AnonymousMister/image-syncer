@@ -17,5 +17,5 @@
 #docker.io/kuingsmile/piclist: registry.cn-shanghai.aliyuncs.com/all_lib/piclist
 
 
-docker.io/kopia/kopia:latest: registry.cn-shanghai.aliyuncs.com/all_lib/kopia
+docker.io/kopia/kopia: registry.cn-shanghai.aliyuncs.com/all_lib/kopia
 
