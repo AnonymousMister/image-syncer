@@ -17,5 +17,6 @@
 #docker.io/kuingsmile/piclist: registry.cn-shanghai.aliyuncs.com/all_lib/piclist
 
 
-docker.io/kopia/kopia: registry.cn-shanghai.aliyuncs.com/all_lib/kopia
+#docker.io/kopia/kopia: registry.cn-shanghai.aliyuncs.com/all_lib/kopia
+ghcr.io/giuseppe99barchetta/google-photos-uploader:latest: registry.cn-shanghai.aliyuncs.com/all_lib/google-photos-uploader
 
